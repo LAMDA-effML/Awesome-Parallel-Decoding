@@ -36,7 +36,7 @@ Autoregressive (AR) decoding generates one token per forward pass, leaving the s
 <!-- <a id="contents-with-subclasses"></a>
 ## 📖 Contents with Subclasses
 
-The taxonomy contains **342 category placements covering 340 unique papers**. **Agent Forest** and **JetSpec** each belong to two categories and therefore appear twice. Counts below summarize the complete paper-by-paper placements shown in the overview and detailed tables.
+The taxonomy contains **350 category placements covering 348 unique papers**. **Agent Forest** and **JetSpec** each belong to two categories and therefore appear twice. Counts below summarize the complete paper-by-paper placements shown in the overview and detailed tables.
 
 - [🗺️ Overview: A Taxonomy of Parallel Decoding](#taxonomy-overview)
 - [📙 1. Token-Level Parallel Decoding](#class-1)
@@ -47,7 +47,7 @@ The taxonomy contains **342 category placements covering 340 unique papers**. **
 
   - [1.2 Drafting within the Target Model](#subclass-1-2) — The target model produces its own drafts through layer skipping, early exit, attached prediction heads, or internal feature prediction, removing the need for a separate full draft model.
 
-    **36 papers.**
+    **37 papers.**
 
   - [1.3 Retrieval-Based and Non-Parametric Drafting](#subclass-1-3) — Drafts come from retrieved text, n-gram or suffix caches, reusable context patterns, or parameter-free fixed-point/Jacobi procedures.
 
@@ -59,7 +59,7 @@ The taxonomy contains **342 category placements covering 340 unique papers**. **
 
   - [1.5 Cross-Technique Integration](#subclass-1-5) — Speculative decoding is integrated with another technique or application domain, including multimodal generation, quality/alignment/safety controls, watermarking, and accelerated reinforcement-learning rollouts.
 
-    **19 papers.**
+    **23 papers.**
 
 - [📙 2. Sequence-Level Parallel Decoding](#class-2)
 
