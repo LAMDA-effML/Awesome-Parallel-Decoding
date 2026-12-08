@@ -9,7 +9,7 @@
 [![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC--BY--NC--ND%204.0-blue.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 [![PRWelcome](https://img.shields.io/badge/PRs-Welcome-red)](https://github.com/ZinYY/Awesome-Parallel-Decoding/pulls)
 [![Last Commit](https://img.shields.io/github/last-commit/ZinYY/Awesome-Parallel-Decoding.svg)](https://github.com/ZinYY/Awesome-Parallel-Decoding)
-[![Paper](https://img.shields.io/badge/Survey-Paper-blue)](./paper/PD_Survey.pdf)
+[![Paper](https://img.shields.io/badge/Survey-Paper-blue)](https://www.lamda.nju.edu.cn/qianyy/paper/PD_Survey_1120.pdf)
 
 📒 A curated list of **Awesome Parallel Decoding** papers to accelerate the inference of (autoregressive) LLMs.
 
@@ -19,7 +19,7 @@ Autoregressive (AR) decoding generates one token per forward pass, leaving the s
 
 ## 📢 News
 
-- `2026-10-18` Our survey paper is now available! Please see [paper/PD_Survey.pdf](./paper/PD_Survey.pdf).
+- `2026-10-18` Our survey paper is now available! Please see [here](https://www.lamda.nju.edu.cn/qianyy/paper/PD_Survey_1120.pdf).
 
 <a id="contents"></a>
 ## 📖 Contents
@@ -796,7 +796,7 @@ Contributions are very welcome! If you would like to add a paper, fix metadata (
 }
 ```
 
-📖 Our survey paper is at [this file](./paper/PD_Survey.pdf).
+📖 Our survey paper is at [this file](https://www.lamda.nju.edu.cn/qianyy/paper/PD_Survey_1120.pdf).
 
 ## 💬 Wechat Group
 
