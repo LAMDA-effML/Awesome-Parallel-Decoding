@@ -5,11 +5,8 @@
 # Awesome-Parallel-Decoding
 
 [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/ZinYY/Awesome-Parallel-Decoding)
-[![Stars](https://img.shields.io/github/stars/ZinYY/Awesome-Parallel-Decoding?style=social)](https://github.com/ZinYY/Awesome-Parallel-Decoding)
-[![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC--BY--NC--ND%204.0-blue.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
-[![PRWelcome](https://img.shields.io/badge/PRs-Welcome-red)](https://github.com/ZinYY/Awesome-Parallel-Decoding/pulls)
-[![Last Commit](https://img.shields.io/github/last-commit/ZinYY/Awesome-Parallel-Decoding.svg)](https://github.com/ZinYY/Awesome-Parallel-Decoding)
 [![Paper](https://img.shields.io/badge/Survey-Paper-blue)](https://www.lamda.nju.edu.cn/qianyy/paper/PD_Survey_1120.pdf)
+[![Blog](https://img.shields.io/badge/Survey-Blog-green)](https://lamda-effml.github.io/blogs/pd_survey/)
 
 📒 A curated list of **Awesome Parallel Decoding** papers to accelerate the inference of (autoregressive) LLMs.
 
@@ -19,6 +16,7 @@ Autoregressive (AR) decoding generates one token per forward pass, leaving the s
 
 ## 📢 News
 
+- `2026-11-20` We release the blog of our parallel decoding survey! Please see [here](https://lamda-effml.github.io/blogs/pd_survey/).
 - `2026-10-18` Our survey paper is now available! Please see [here](https://www.lamda.nju.edu.cn/qianyy/paper/PD_Survey_1120.pdf).
 
 <a id="contents"></a>
