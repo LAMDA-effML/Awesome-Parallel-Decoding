@@ -16,8 +16,8 @@ Autoregressive (AR) decoding generates one token per forward pass, leaving the s
 
 ## 📢 News
 
-- `2026-11-20` We release the blog of our parallel decoding survey! Please see [here](https://lamda-effml.github.io/blogs/pd_survey/).
-- `2026-10-18` Our survey paper is now available! Please see [here](https://www.lamda.nju.edu.cn/qianyy/paper/PD_Survey_1120.pdf).
+- `2026-11-20` We release the **blog** of our parallel decoding survey! Please see our blog [here](https://lamda-effml.github.io/blogs/pd_survey/).
+- `2026-10-18` Our survey **paper** is now available! Please see our paper [here](https://www.lamda.nju.edu.cn/qianyy/paper/PD_Survey_1120.pdf).
 
 <a id="contents"></a>
 ## 📖 Contents
