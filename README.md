@@ -4,7 +4,7 @@
 
 # Awesome-Parallel-Decoding
 
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/ZinYY/Awesome-Parallel-Decoding)
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/LAMDA-effML/Awesome-Parallel-Decoding)
 [![Paper](https://img.shields.io/badge/Survey-Paper-blue)](https://www.lamda.nju.edu.cn/qianyy/paper/PD_Survey_1120.pdf)
 [![Blog](https://img.shields.io/badge/Survey-Blog-green)](https://lamda-effml.github.io/blogs/pd_survey/)
 
@@ -242,7 +242,7 @@ Token-level methods shorten autoregressive generation by proposing, organizing, 
 |2025.09|<a id="RepSpec_ICLR_26"></a>[**[RepSpec]** Structural Re-parameterized Draft Model Training for Speculative Decoding](https://openreview.net/forum?id=bqEi97qzzz)|Feiye Huo et al. (@PKU \& Meituan)| |ICLR'26|
 |2025.10|<a id="AdaSPEC_NeurIPS_25"></a>[**[AdaSPEC]** Selective Knowledge Distillation for Efficient Speculative Decoders](https://arxiv.org/abs/2510.19779)|Yuezhou Hu et al. (@UC Berkeley \& Georgia Tech \& THU)|[[code]](https://github.com/yuezhouhu/adaspec)![](https://img.shields.io/github/stars/yuezhouhu/adaspec?style=social)|NeurIPS'25|
 |2026.01|<a id="Flatter_Tokens_ICLR_26"></a>[**Flatter Tokens are More Valuable for Speculative Draft Model Training**](https://arxiv.org/abs/2601.18902)|Jiaming Fan et al. (@SEU \& NUIST \& Qiyuan Tech)|[[code]](https://github.com/fjm9933/Flatness)![](https://img.shields.io/github/stars/fjm9933/Flatness?style=social)|ICLR'26|
-|2026.03|<a id="OnlineSPEC_ICML_26"></a>[**[OnlineSPEC]** When Drafts Evolve: Speculative Decoding Meets Online Learning](https://arxiv.org/abs/2603.12617)|Yu-Yang Qian et al. (@NJU \& UCSD)|[[code]](https://github.com/ZinYY/OnlineSPEC)![](https://img.shields.io/github/stars/ZinYY/OnlineSPEC?style=social)|ICML'26|
+|2026.03|<a id="OnlineSPEC_ICML_26"></a>[**[OnlineSPEC]** When Drafts Evolve: Speculative Decoding Meets Online Learning](https://arxiv.org/abs/2603.12617)|Yu-Yang Qian et al. (@NJU \& UCSD)|[[code]](https://github.com/LAMDA-effML/OnlineSPEC)![](https://img.shields.io/github/stars/LAMDA-effML/OnlineSPEC?style=social)|ICML'26|
 |2026.05|<a id="DPACE_NeurIPS_26"></a>[**[D-PACE]** D-PACE: Dynamic Position-Aware Cross-Entropy for Parallel Speculative Drafting](https://neurips.cc/virtual/2026/poster/152718)|Tianyu Wu et al. (@Harvard \& MIT)|[[code]](https://github.com/Lucas-TY/D-PACE)![](https://img.shields.io/github/stars/Lucas-TY/D-PACE?style=social)|NeurIPS'26|
 |2026.05|<a id="DraftOPD_EMNLP_26"></a>[**[Draft-OPD]** Draft-OPD: On-Policy Distillation for Speculative Draft Models](https://arxiv.org/abs/2605.29343)|Haodi Lei et al. (@SJTU \& Shanghai AI Laboratory \& Tsinghua \& CUHK \& PKU \& Zhejiang University)|[[code]](https://github.com/bingyang-lei/Draft-OPD)![](https://img.shields.io/github/stars/bingyang-lei/Draft-OPD?style=social)|EMNLP'26|
 
@@ -797,7 +797,7 @@ Contributions are very welcome! If you would like to add a paper, fix metadata (
   title        = {Parallel Decoding of Language Models: A Survey},
   author       = {Yu-Yang Qian and Jia-Chen Liu and Hao-Cong Wu and Lanxiang Hu and Yibo Zhu and Hao Zhang and Peng Zhao},
   year         = {2026},
-  note         = {\url{https://github.com/ZinYY/Awesome-Parallel-Decoding}}
+  note         = {\url{https://github.com/LAMDA-effML/Awesome-Parallel-Decoding}}
 }
 ```
 
